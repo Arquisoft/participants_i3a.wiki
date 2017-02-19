@@ -5,7 +5,7 @@
 * **WebService** offering a HTML interface to ease the navigation of the client.
 * **Testing for RestService** almost done, still needs some work.
 * **Testing for WebService** completed, all tests passing successfully.
-* Some **aesthetic improvments** to the WebService user interface using **Bootstrap**.
+* Some **aesthetic improvements** to the WebService user interface using **Bootstrap**.
 
 
 # TO-DO:
