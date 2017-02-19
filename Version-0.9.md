@@ -11,3 +11,4 @@
 # TO-DO:
 * Improvements on RestServiceTests
 * Some minor bug fixes relating navegavility and html interface.
+* Documentation of Java classes
