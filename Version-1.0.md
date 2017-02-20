@@ -8,6 +8,4 @@
 * Some **aesthetic improvements** to the WebService user interface using **Bootstrap**.
 * Some minor bug fixes relating navegavility and html interface.
 * Documentation of Java classes
-
-# TO-DO:
 * Improvements on RestServiceTests
